@@ -1,0 +1,2 @@
+export function Settings() { return ( <div className="w-full space-y-6"> <div> <h1 className="mb-2 text-3xl font-semibold text-black">Settings</h1> <p className="text-[#7c838e]">Configure your dashboard preferences</p> </div> <div className="rounded-[20px] border border-[#e8edf5] bg-white p-12 text-center shadow-[0_12px_30px_rgba(28,46,74,0.06)]"> <div className="text-6xl mb-4">⚙️</div> <h3 className="text-xl font-semibold mb-2">Settings Panel</h3> <p className="text-[#7c838e]">Dashboard configuration options coming soon</p> </div> </div> );
+}
